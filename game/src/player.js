@@ -126,3 +126,5 @@ export function createKeeper(world) {
 
   return { body, placeAt, update, blockedAt, reaches, overlaps, box };
 }
+
+// recorded final pass: player.js

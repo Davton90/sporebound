@@ -539,3 +539,5 @@ function runShot(name) {
 
 if (shot) runShot(shot);
 else runGame();
+
+// recorded final pass: main.js

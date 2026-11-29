@@ -288,3 +288,5 @@ export function createWorld(seed) {
     generate,
   };
 }
+
+// recorded final pass: world.js

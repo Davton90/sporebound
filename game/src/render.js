@@ -528,3 +528,5 @@ export function createRenderer(canvas) {
   return { draw };
 }
 
+// recorded final pass: render.js
+

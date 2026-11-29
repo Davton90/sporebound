@@ -557,3 +557,5 @@ export function createSprites() {
   return { tile, drawBackdrop, drawKeeper, drawGrowth, drawGlowcap, drawShrine, drawHeart, drawSporePip, drawCapIcon };
 }
 
+// recorded final pass: sprites.js
+
