@@ -1,0 +1,8 @@
+{
+  "name": "sporebound",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SPOREBOUND — a 2D voxel cave where seeds grow into the blocks you climb.",
+  "license": "MIT"
+}
